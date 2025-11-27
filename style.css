@@ -1,0 +1,267 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style-type: none;
+}
+
+nav {
+    width: 100%;
+    height: 100px;
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0px;
+    padding-right: 0px;
+    border: 3px solid #16688A;
+}
+
+.logo {
+    width: 20%;
+    text-align: center;
+    align-content: center;
+}
+
+.menu {
+    width: 80%;
+    background-color: #62C5A9;
+    height: 94px;
+    padding: 0px 40px;
+    align-content: center;
+}
+
+.menu>ul {
+    display: flex;
+    justify-content: space-around;
+}
+
+.menu>ul>li>a {
+    padding: 40px 50px;
+    color: white;
+    font-size: 18px;
+
+}
+
+.menu>ul>li>a:hover {
+    background-color: #16688A;
+
+}
+
+.plans {
+    width: 50%;
+    height: 160px;
+    display: none;
+    justify-content: space-around;
+    background-color: #16688A;
+    padding: 10px;
+    color: white;
+    position: absolute;
+    margin: 0 22%;
+    z-index: 2;
+}
+
+.plans li {
+    margin-top: 5px;
+    color: white;
+}
+
+.plans a {
+    color: white;
+    padding: 5px;
+}
+
+.plans a:hover {
+    background-color: #62C5A9;
+    border-radius: 8px;
+}
+
+.p1 {
+    border-right: 2px solid;
+    padding-right: 14px;
+}
+
+.p2 {
+    border-right: 2px solid;
+    padding-right: 14px;
+}
+
+.manage {
+    margin: 0 31%;
+}
+
+.desti {
+    margin: 0 38%;
+}
+
+.areward {
+    margin: 0 48%;
+}
+
+.helpp {
+    margin: 0 49%;
+}
+
+/* Sec-1 */
+.sec1 {
+    width: 100%;
+    height: 90vh;
+}
+
+.slide {
+    width: 100%;
+    height: 90vh;
+    background-size: cover;
+    background-position: center;
+    position: absolute;
+    left: 0;
+    opacity: 0;
+    transition: opacity 1s ease;
+}
+
+.slide.active {
+    opacity: 1;
+    z-index: 1;
+}
+
+#s1 {
+    background-image: url(assets/slider/1.jpg);
+}
+
+#s2 {
+    background-image: url(assets/slider/2.jpg);
+}
+
+#radios {
+    position: absolute;
+    bottom: 10px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    z-index: 1;
+}
+
+#radios input {
+    width: 35px;
+    height: 35px;
+    cursor: pointer;
+}
+
+/* Sec-2 */
+.sec-2,
+.sec2-main {
+    width: 80%;
+    height: 140px;
+    margin: 0px auto;
+    border: solid;
+    margin-top: 40px;
+    background-color: #16688A;
+    color: white;
+    padding: 10px;
+    border-radius: 20px 20px 0px 0px;
+    position: relative;
+    top: -50px;
+    z-index: 4;
+}
+
+.sec2-main {
+    margin-top: 10px;
+    width: 95%;
+    text-align: center;
+}
+
+.flights {
+    width: 102%;
+    height: 40px;
+    align-content: center;
+    background-color: #62C5A9;
+    position: relative;
+    top: -10px;
+    right: 10px;
+    border-radius: 15px 15px 0px 0px;
+
+}
+
+.sec2-inputs input {
+    padding: 10px;
+    border: none;
+    outline: none;
+    display: inline-block;
+}
+
+/* Sec-3 */
+.sec-3 {
+    width: 100%;
+    height: 100vh;
+}
+
+.sec-3-img1 {
+    background: url("assets/section-assets/1.jpg") no-repeat center center;
+    background-size: cover;
+    background-color: #16678ab1;
+    background-blend-mode: multiply;
+    width: 100%;
+    height: 100vh;
+    padding: 10px;
+}
+
+.sec-3-con {
+    width: 40%;
+    height: 200px;
+    background-color: #62c5a99d;
+    line-height: 30px;
+    padding: 10px;
+    text-align: justify;
+    border-radius: 20px 0px 0px 10px;
+    color: white;
+    
+}
+
+.sec-3 button {
+    padding: 7px;
+    background-color: #16688A;
+    border-radius: 10px;
+    color: white;
+    border: none;
+}
+
+.sec-3 button:hover {
+    padding: 5px;
+    background-color: #62C5A9;
+    border: 2px solid #16688A;
+}
+.sec-3-service{
+    margin: 10px 0px;
+    height: 400px;
+    background-color: #62C5A9;
+    color: white;
+    align-content: center;
+}
+.sec-3-service>h2{
+    text-align: center;
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+.sec-3-card1{
+    width: 220px;
+    height: 250px;
+    padding: 5px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+.sec-3-card1 a{
+    color: white;
+
+}
+.sec-3-card1 p{
+line-height: 1.5;
+}
+
+.sec-3-cards{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
